@@ -1,0 +1,32 @@
+/* Cabeçalho (header) */
+.cabecalho{
+    background-color: aqua; /* Cor de fundo */
+    color: cornflowerblue; /* Cor de texto */
+}
+
+/* Título principal (h1) que está no cabecalho (header) */
+.cabecalho__titulo{
+    font-weight: bold; /* Texto em negrito */
+    font-size: 5.5rem;
+    text-transform: uppercase; /* Transforma o texto em maiuscula */
+    font-family: "Bitcount Prop Single Ink", system-ui;
+}
+
+/* Subtitulo (p) que esta no cabecalho (header) */
+.cabecalho__subtitulo{
+    font-style: italic ; /* Texto em itálico */
+}
+    
+.meio{
+    background-color: blueviolet;
+    color: aquamarine;
+}
+
+.rodape{
+    background-color: brown;
+    color: rgb(228, 196, 255);
+    font-weight: bold;
+    font-size: 3.5rem;
+    text-transform: lowercase;
+    font-family: "Bitcount Prop Single Ink", system-ui;
+}

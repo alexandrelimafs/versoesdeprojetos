@@ -1,0 +1,8 @@
+ul{
+    background-color: red;
+    color:white;
+    font-weight: bold; /* Texto em negrito */
+    font-style:italic; /* Texto em itálico */
+    text-decoration: line-through; /* Texto sublinhado ou taxado */
+    font-size: 35px; /* Tamanho da Fonte */
+}

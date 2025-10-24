@@ -1,0 +1,42 @@
+.exemplo{
+    background-color: red;
+    color:white;
+    font-weight: bold; /* Texto em negrito */
+    font-style:italic; /* Texto em itálico */
+    text-decoration: line-through; /* Texto sublinhado ou taxado */
+    font-size: 35px; /* Tamanho da Fonte */
+}
+
+.cabecalho{
+    background-color: aqua;
+    color: cornflowerblue;
+}
+.meio{
+    background-color: blueviolet;
+    color: aquamarine;
+}
+
+.rodapé{
+    background-color: brown;
+    color: bisque;
+}
+
+body{
+    background-color: darkgrey;
+}
+
+h1{
+    color:white;
+}
+
+p{
+    color: aqua;
+}
+
+h2{
+    color: aqua;
+}
+
+footer{
+    color:blueviolet
+}

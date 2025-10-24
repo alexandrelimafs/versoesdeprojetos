@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato HTML</title>
+</head>
+<body>
+    <header>
+
+    </header>
+
+    <main> <!--Conteúdo principal da página-->
+        <h2>Contato</h2>
+
+        <!-- Contatos-->
+        <form method="post">
+            <ul>
+                <li>
+                    <label for="nome">Digite seu Nome:</label>
+                    <input type="text" name="nome" id="nome" required placeholder="Digite seu nome completo" autofocus/>
+                </li>
+                <li>
+                    <label for="Email">Digite seu E-mail:</label>
+                    <input type="email" name="email" id="email"/>
+                </li>
+                <li>
+                    <label for="Telefone">Digite seu Telefone:</label>
+                    <input type="tel" name="telefone" id="telefone">
+                </li>
+                <li>
+                    <label for="Whats">Esse telefone é whatsapp?:</label>
+                    <input type="radio" name="whats" id="whats-sim"><label for="whats-sim">Sim</label> 
+                    <input type="radio" name="whats" id="whats-nao"><label for="whats-nap">Não</label> 
+                </li>
+                <li>
+                    <label for="Assunto">Assunto:</label>
+                    <select name="assunto" id="assunto">
+                        <option value="sugestao">Sugestão</option>
+                        <option value="informacao">Informação</option>
+                        <option value="reclamaçao">Reclamação</option>
+                        <option value="outros">Outros assuntos</option>
+                    </select>
+                </li>
+                <li>
+                    <label for="mensagem">Digite sua mensagem</label><textarea name="msg" id="msg"></textarea>
+                </li>
+                <li>
+                    <button type="submit">Enviar</button>
+                </li>
+            </ul>
+    </main>  
+
+    
+</body>
+</html>

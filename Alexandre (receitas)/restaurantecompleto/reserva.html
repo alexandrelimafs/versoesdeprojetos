@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatos</title>
+</head>
+
+<body>
+    <header>
+
+    </header>
+
+
+    <main> <!--Conteúdo principal da página -->
+        <h2>Reserva</h2>
+
+        <!--Formulário-->
+        <form method="post">
+            <ul>
+                <li>
+                    <label for="Nome">Nome:</label>
+                    <input type="text" name="nome" id="nome" required placeholder="Digite seu nome completo" autofocus/>
+                </li>
+                <li>
+                    <label for="Telefone">Telefone:</label>
+                   <input type="tel" name="telefone" id="telefone" required placeholder="(XX)9XXXXXXXX" minlegth="11" max="14">
+                </li>
+                <li>
+                    <label for="Email">E-mail:</label>
+                    <input type="email" name="email" id="email"/>
+                </li>
+                <li>
+                    <label for="Qtd pessoas">Qtd.pessoas:</label>
+                    <input type="number" name="qtd-pessoas" id="qtd-pessoas" required>
+                </li>
+                <li>
+                    <label for="Data">Data da Reserva:</label>
+                    <input type="date" name="data" id="data" required>
+                </li>
+                <li>
+                    <label for="horario">Horário da reserva</label>
+                    <input type="time" name="horario" id="horario" required>
+                </li>
+                <li>
+                    <label for="Observações">Observacoes:</label>
+                    <textarea name="observacoes" id="observacoes"></textarea>
+                </li>
+                <li>
+                    <button type="submit">Reservar</button>
+                </li>
+                
+            </ul>
+        </form>
+    </main>
+
+
+    <footer>
+
+    </footer>
+</body>
+</html>

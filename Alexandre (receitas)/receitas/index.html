@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head> <!-- Cabeçalho. Info navegadores e buscadores-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" contente="Alexandre"/>
+    <meta name="description" contente="Resuno do site"/>
+    <linl rel="stylesheeet" href="css/estilo.css"></linl>
+    <title>Melhores receitas do nosso restaurante que você verá hoje</title>
+    <link rel="stylesheet" href="css/estilo.css"/>
+    <linl rel="icon" href="img/comida.ico" type="image/x-icon"/>
+</head>
+<body> <!-- Corpo (conteúdo) da Página. Info usuários-->
+    <header> <!-- Topo/Cabeçalho-->
+        <h1>Restaurante do Pajeú</h1>
+        <h2>Abertos todos os dias das 11h ás 23h</h2>
+
+        <nav> <!-- Mebu de Nvegação dos Links-->
+            <ul> <!--Lista não ordenada-->
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="cafe_lanche.html">Café da manhã e Lanches</a></li>
+                <li><a href="almoco_janta.html">Almoço e Jantar</a></li>
+                <li><a href="sobremesa.html">Sobremesas</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main> <!-- Conteúdo principal da Página-->
+        <section>
+            <img src="img/bife.jpg" alt="Porção de um bife em um prato">
+            <h2><a>Bife</a></h2>
+            <p>Um dos melhores bifes que você vai ver aqui</p>
+        </section>
+
+        <section>
+            <h2>Cardápio</h2>
+            <table border="1" cellpadding="8">
+                <tr>
+                    <th>Prato</th>
+                    <th>Descrição</th>
+                    <th>Preço</th>
+                </tr>
+                <tr>
+                    <td>Feijoada</td>
+                    <td>Completa, com arroz, farofa e couve refogada</td>
+                    <td>R$ 25,00</td>
+                </tr>
+                <tr>
+                    <td>Moqueca</td>
+                    <td>Peixe fresco ao molho de dendê e leite de coco</td>
+                    <td>R$ 30,00</td>
+                </tr>
+                <tr>
+                    <td>Macarronada</td>
+                    <td>Com molho caseiro de tomate e manjericão</td>
+                    <td>R$ 18,00</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Galeria de Imagens</h2>
+            <img src="img/prato1.jpg" alt="Prato 1" width="200">
+            <img src="img/prato2.jpg" alt="Prato 2" width="200">
+            <img src="img/prato3.jpg" alt="Prato 3" width="200">
+        </section>
+
+        <section>
+            <h2>Vídeo da nossa cozinha</h2>
+            <video src="video/cozinha.mp4" controls width="400"></video>
+        </section>
+
+        <section>
+            <h2>Deixe sua Mensagem</h2>
+            <form action="enviar.php" method="post">
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" name="nome" required><br><br>
+
+                <label for="email">E-mail:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="mensagem">Mensagem:</label><br>
+                <textarea id="mensagem" name="mensagem" rows="5" cols="40" required></textarea><br><br>
+
+                <input type="submit" value="Enviar">
+            </form>
+        </section>
+
+        <section>
+            <h2>Localização</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18..." 
+                    width="400" height="300" style="border:0;" 
+                    allowfullscreen="" loading="lazy"></iframe>
+        </section>
+    </main>
+    <footer> <!-- Rodapé/fim da página-->
+        <H2>Contatos</H2>
+        <ul>
+            <li>Endereço: Rua dos Bobos, nº 0 - Centro. </li>
+            <li><a href="tel:+5587999999999"> Telefone: (87) 99999-9999</a></li>
+            <li><a href="mailto:restaurante_html@gmail.com">E-mail: restaurante_html@gmail.coma</a></li>
+            <li><a href="htpps://www.instagram.com/restaurante_html">Instagram: @restaurante_html</a></li>
+        </ul>
+        <p>&copy; 2025 Restaurante do Pajeú - Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

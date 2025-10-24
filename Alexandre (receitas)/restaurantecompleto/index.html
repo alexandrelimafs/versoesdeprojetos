@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<!-- 
+=== PDF 1: Estrutura Básica e Tags Semânticas ===
+Professora: Sionise Gomes - Web1
+-->
+<html lang="pt-BR">
+<head>
+    <!-- Cabeçalho. Info navegadores e buscadores -->
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Seu nome">
+    <meta name="description" content="Cardápio do Restaurante HTML">
+    <title>Restaurante HTML</title>
+    <link rel="stylesheet" href="css/estilo.css"/>
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon"/>
+</head>
+
+<body>
+    <!-- Corpo (conteúdo) da Página. Info usuários -->
+    <header>
+        <!-- Topo/cabeçalho -->
+        <h1>Restaurante HTML</h1>
+        <h2>Aberto todos os dias das 11h as 23h</h2>
+    </header>
+
+    <main>
+        <!-- Conteúdo principal do site, o meio -->
+        
+        <!-- === PDF 2: Tags de Texto e Links === -->
+        <section>
+            <h3>Pratos Principais</h3>
+            
+            <p>Olá! Esse é sua aula de HTML, aqui vamos conhecer algumas tags utilizadas para estruturar um site.</p>
+            
+            <p>
+                A economia global <b>cresceu</b> no último trimestre, mas o relatório oficial aponta um dado 
+                <strong>alarmante</strong> sobre a inflação.
+            </p>
+            
+            <p>
+                O mar, vasto e profundo,<br>
+                Canta canções de areia,<br>
+                Enquanto o sol, no segundo,<br>
+                Brilha na água cheia.<br>
+            </p>
+
+            <!-- Lista Não Ordenada -->
+            <h4>Ingredientes</h4>
+            <ul>
+                <li>Item A</li>
+                <li>Item B</li>
+                <li>Item C</li>
+            </ul>
+
+            <!-- Lista Ordenada -->
+            <h4>Top 3 Pratos</h4>
+            <ol>
+                <li>Filé Mignon</li>
+                <li>Risotto</li>
+                <li>Tiramisu</li>
+            </ol>
+
+            <!-- Links -->
+            <nav>
+                <ul>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="http://www.ifpe.edu.br">IFPE</a></li>
+                    <li><a href="mailto:sionise@sionise.com">Enviar E-mail</a></li>
+                    <li><a href="tel:+558399999999">Ligar Agora</a></li>
+                    <li><a href="https://wa.me/558399999999">WhatsApp</a></li>
+                </ul>
+            </nav>
+        </section>
+
+        <!-- === PDF 3: Tags de Mídias === -->
+        <section>
+            <h3>Nossas Fotos</h3>
+            
+            <!-- Imagem básica -->
+            <img src="img/por-do-sol.png" alt="A imagem mostra um pôr do sol"/>
+            
+            <!-- Figure com figcaption -->
+            <figure>
+                <img src="img/elefante.jpg" alt="Silhueta de um elefante e ao fundo um pôr do sol"/>
+                <figcaption>#Sunset</figcaption>
+            </figure>
+            
+            <!-- Múltiplas imagens em um figure -->
+            <figure>
+                <img src="img/coxinha-frente.jpg" alt="Coxinha"/>
+                <img src="img/coxinha-cortada.jpg" alt="Coxinha cortada"/>
+                <figcaption>Coxinha de frango com catupiry</figcaption>
+            </figure>
+            
+            <!-- Picture para responsividade -->
+            <picture>
+                <source srcset="img/flor-mobile.jpg" media="(max-width:600px)"/>
+                <source srcset="img/flor-maior.jpg" media="(min-width:1200px)"/>
+                <img src="img/flor.jpg" alt="Flor desenhada"/>
+            </picture>
+            
+            <!-- Combinação figure + picture -->
+            <figure>
+                <picture>
+                    <source srcset="img/flor-vertical.jpg" media="(max-width: 600px)">
+                    <img src="img/flor-horizontal.jpg" alt="Flor">
+                </picture>
+                <figcaption>Flor de Jasmim</figcaption>
+            </figure>
+
+            <!-- Vídeo -->
+            <video controls>
+                <source src="video/video.mp4" type="video/mp4">
+                <source src="video/video.webm" type="video/webm">
+                <p>Seu navegador não suporta vídeo HTML5.</p>
+            </video>
+
+            <!-- Vídeo com legendas -->
+            <video controls>
+                <source src="video/video.mp4" type="video/mp4">
+                <track src="legenda-pt.vtt" kind="subtitles" srclang="pt-BR" label="Português">
+            </video>
+
+            <!-- Áudio -->
+            <audio src="audio/musica.mp3" controls>Seu navegador não suporta áudio HTML5.</audio>
+
+            <!-- Iframe do YouTube -->
+            <iframe 
+                width="560" 
+                height="315" 
+                src="https://www.youtube.com/embed/Qgyc1z0Z9YjwJK4kMJwQyEJ" 
+                title="Vídeo Aula HTML">
+            </iframe>
+        </section>
+
+        <!-- === PDF 4: Formulários === -->
+        <section>
+            <h3>Formulário de Contato</h3>
+            
+            <!-- Formulário com método POST -->
+            <form method="post" action="recebe-dados.php" enctype="multipart/form-data">
+                
+                <!-- Fieldset 1: Dados Pessoais -->
+                <fieldset>
+                    <h2>Seus Dados Pessoais</h2>
+                    <ul>
+                        <li>
+                            <label for="nome">*Primeiro Nome:</label>
+                            <input type="text" name="nome" id="nome" required placeholder="Digite o seu primeiro nome" autofocus/>
+                        </li>
+                        <li>
+                            <label for="sobrenome">Sobrenome:</label>
+                            <input type="text" name="sobrenome" id="sobrenome" placeholder="Digite o seu sobrenome"/>
+                        </li>
+                        <li>
+                            <label for="telefone">Celular:</label>
+                            <input type="tel" name="telefone" id="telefone" placeholder="Digite o número do seu"/>
+                        </li>
+                        <li>
+                            <label for="email">*Email:</label>
+                            <input type="email" name="email" id="email" required placeholder="Digite o seu e-mail"/>
+                        </li>
+                        <li>
+                            <p>Forma de Contato:</p>
+                            <input type="radio" name="contato" id="contato-email" value="email" checked/>
+                            <label for="contato-email">E-mail</label>
+                            <input type="radio" name="contato" id="contato-cel" value="cel"/>
+                            <label for="contato-cel">Celular</label>
+                        </li>
+                        <li>
+                            <p>Interesses:</p>
+                            <input type="checkbox" name="html" id="html" value="html"/>
+                            <label for="html">HTML</label>
+                            <input type="checkbox" name="css" id="css" value="css"/>
+                            <label for="css">CSS</label>
+                        </li>
+                        <li>
+                            <label for="satisfacao">Satisfação:</label>
+                            <input type="range" id="satisfacao" name="satisfacao" min="0" max="50"/>
+                        </li>
+                    </ul>
+                </fieldset>
+
+                <!-- Fieldset 2: Mensagem -->
+                <fieldset>
+                    <h2>Sua Mensagem</h2>
+                    <ul>
+                        <li>
+                            <label for="msg">Escreva sua mensagem:</label>
+                        </li>
+                        <li>
+                            <textarea name="msg" id="msg" placeholder="Escreva sua mensagem..."></textarea>
+                        </li>
+                        <li>
+                            <label for="arquivo">Anexar arquivo:</label>
+                            <input type="file" id="arquivo" name="arquivo"/>
+                        </li>
+                    </ul>
+                </fieldset>
+
+                <!-- Fieldset 3: Busca -->
+                <fieldset>
+                    <form id="frmSearch">
+                        <label for="pesquisa">Informe o que você deseja pesquisar:</label>
+                        <input type="search" id="pesquisa" name="q" placeholder="Buscar no site..."/>
+                        <input type="submit" value="Buscar"/>
+                    </form>
+                </fieldset>
+
+                <!-- Fieldset 4: Seleção -->
+                <fieldset>
+                    <label for="cars">Escolha um prato:</label>
+                    <select name="cars" id="cars">
+                        <option value="file">Filé Mignon</option>
+                        <option value="risotto">Risotto</option>
+                        <option value="tiramisu">Tiramisu</option>
+                    </select>
+                </fieldset>
+
+                <!-- Botões -->
+                <button type="submit">Enviar</button>
+                <input type="reset" value="Limpar"/>
+                <input type="button" value="Ajuda"/>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <!-- Rodapé/fim da página-->
+        <p>Restaurante HTML &copy; 2023</p>
+        <p>Endereço: Rua Exemplo, 123 - Centro</p>
+        <nav>
+            <ul>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+</html>
